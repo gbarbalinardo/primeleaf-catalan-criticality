@@ -41,11 +41,16 @@ prime-paper2/
 │   └── compute_profiles.py                   # Recomputes Bessel density, onset, and angular grids
 ├── tests/
 │   └── test_paper2.py                        # 29 offline pytest checks
+├── blog/
+│   ├── catalan-criticality-blog.md           # Plain-English companion blog post
+│   └── social-launch.md                      # LinkedIn post + 5-post X/Twitter thread + figure guide
 ├── submission/
 │   ├── primeleaf-paper2-arxiv-v1.tar.gz      # Standalone arXiv source bundle
 │   ├── arxiv-metadata.md                     # arXiv categories, comments, and <1920-char abstract
-│   └── cover-letter-jsp.{tex,pdf}            # Journal of Statistical Physics cover letter
+│   ├── cover-letter-jsp.{tex,pdf}            # Journal of Statistical Physics cover letter
+│   └── upload-checklist.md                   # Step-by-step arXiv & JSP upload guide
 ├── CITATION.cff
+├── LICENSE
 └── README.md
 ```
 
