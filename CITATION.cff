@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, archive, verification scripts, or Lean 4 library, please cite it as below."
+title: "Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality"
+type: software
+version: "1.0.0"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Barbalinardo"
+    given-names: "Giuseppe"
+    affiliation: "Da Vinci Labs, Berkeley, CA, USA"
+    email: "giuseppe@dvnclabs.com"
+    orcid: "https://orcid.org/0000-0002-7829-4403"
+keywords:
+  - Catalan criticality
+  - prime-leaf tree gas
+  - entanglement scaling
+  - quantum fiber dynamics
+  - continuum random tree
+  - Nearest-Neighbor Interchange
+  - prime zeta function
+  - Riemann zeros
+  - Airy Riccati equation
+  - Laguerre soft edge
+  - Lean 4
+license: "MIT"

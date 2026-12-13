@@ -1,0 +1,31 @@
+# Build artifacts & caches
+lean/.lake/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Raw upstream multi-agent drafting & production directories
+sources_neon/
+sources_astra/
+
+# Internal drafting splits & pre-submission review notes
+paper/sections_1_3.tex
+paper/sections_1_2_3_6.tex
+paper/sections_4_5_app.tex
+paper/bib_astra.tex
+paper/bib_neon.tex
+paper/NOTATION_AND_STYLE.md
+paper/RECONCILED_SPEC.md
+paper/review_*.md
+paper/response_*.md
+submission/cover-letter-jsp-cmp.*

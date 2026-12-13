@@ -1,0 +1,58 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black,citecolor=blue!60!black]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent{\large\textbf{Giuseppe Barbalinardo}}\\
+Da Vinci Labs, Berkeley, CA, USA\\
+Email: \href{mailto:giuseppe@dvnclabs.com}{\texttt{giuseppe@dvnclabs.com}} \quad|\quad
+ORCID: \href{https://orcid.org/0000-0002-7829-4403}{0000-0002-7829-4403}
+
+\vspace{0.8em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.6em}
+
+\noindent December 13, 2026
+
+\vspace{0.8em}
+\noindent\textbf{To the Editors}\\
+\emph{Journal of Statistical Physics}
+
+\vspace{0.8em}
+\noindent\textbf{Re:} Submission of manuscript \emph{``Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality''}
+
+\vspace{0.6em}
+\noindent Dear Editors,
+
+\noindent I am pleased to submit the manuscript \emph{``Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality''} for consideration as a research article in \emph{Journal of Statistical Physics}.
+
+This work develops the large-size, spectral, complex-plane, and double-scaling statistical mechanics of the prime-leaf tree gas introduced in my companion paper (\emph{Prime-Leaf Tree Theory}, Zenodo \texttt{v0.4.0}, \href{https://doi.org/10.5281/zenodo.25151661}{10.5281/zenodo.25151661}; earlier preprint \texttt{arXiv:2612.10941v1}). Resolving positive integers prior to associativity and Bose symmetrization into planar binary coalescence histories over the prime energy spectrum $\{\log p\}$ yields the tree-level Dyson--Schwinger equation $Z_{\mathcal{T}}(s) = P(s) + Z_{\mathcal{T}}(s)^2$, whose dominant singularity is a Catalan square-root fold at $P(\sigma^*) = \tfrac{1}{4}$. Across four self-contained sections, we establish how this fold---together with the chirality-invariant external path length (depth charge)---organizes four distinct regimes:
+
+\begin{enumerate}
+\item \textbf{Root-cut entanglement scaling regimes (\S2).} We prove a multiset hypergeometric chain rule for the exact root-cut Schmidt spectrum, showing that prime powers $2^k$ obey the area-law expansion $S_{\mathrm{bos}}(k) = B - 3\sqrt{\pi}\,k^{-1/2} + O(k^{-1})$ ($B = 3.360491\ldots$), fixed-species proportional families converge to explicit multinomial-shifted constants above $B$ (when at least two proportions are positive), and squarefree integers $p_1\cdots p_k$ obey the intermediate sub-volume law $S_{\mathrm{sf}}(k) = \sqrt{\pi k} + C_{\mathrm{sf}} - \tfrac{11}{8}\sqrt{\pi}\,k^{-1/2} + O(k^{-1})$ ($C_{\mathrm{sf}} = 0.264613\ldots$) despite exponential Schmidt rank $2^k - 2$.
+\item \textbf{Quantum fiber dynamics and collapse onto unordered bushes (\S3).} On the $C_{k-1}$-dimensional prime-power fiber $\mathcal{H}_{2^k}$, we prove that the chiral Hamiltonian $H_\lambda = L_\alpha + \lambda L_\sigma$ gaps the mirror-odd sector by at least $2\lambda$, projects as $\lambda \to \infty$ onto half the Feynman-weighted Nearest-Neighbor Interchange (NNI) Laplacian $H_\infty$ on Wedderburn--Etherington bushes, satisfies two-sided gap equivalence $\Delta_\lambda(k) = \Theta_\lambda(\delta_k)$ for every fixed $\lambda > 0$, and obeys the external-path-length variational bound $\limsup_{k\to\infty}\sqrt{k}\,\delta_k \le 2.31100392\ldots$, confining any limiting dynamical exponent to $z_{\mathrm{dyn}}(\lambda) \in [\tfrac{1}{2}, 1]$.
+\item \textbf{Complex Laguerre poles, vertical density, and M\"obius-signed continuation (\S4).} We give a self-contained Wronskian derivation of the $h = -1/N$ Laguerre soft-edge expansion, compute the limiting principal-branch vertical pole density $D_N(\sigma)/(N-1) \to \kappa(\sigma)$ ($\operatorname{Re} s > \sigma > 1$) and strict onset $N_c(\sigma)$ via Marchenko--Pastur and Jessen--Tornehave theory, prove via M\"obius inversion that no finite $p \to +\infty$ real-target lift can terminate on the critical line $\operatorname{Re} s = \tfrac{1}{2}$, and certify with Arb ball arithmetic that the selected complex lifts from $s_1^{(>1)}$ and $s_1^{\mathrm{crit}}$ cross $\operatorname{Re} s = \tfrac{1}{2}$ transversely and terminate at the half-Riemann zeros $\rho_2/2$ and $\rho_1/2$ on $\operatorname{Re} s = \tfrac{1}{4}$.
+\item \textbf{Airy Riccati limits, subleading separation, and complex escape (\S5).} Along admissible forward rays, backward contraction on the depth-redshift recursion $G(s,z) = P(s) + G(s+z,z)^2$ and decay at $+\infty$ on the Laguerre ODE independently select the recessive Airy Riccati profile $\mathrm{Ai}'/\mathrm{Ai}$ (matching on the real axis under $q_* z = (16N)^{-1}$), separate at first subleading order in the rescaled profile ($c_{\mathrm{red}}(q_0 z)^{1/3}$ with $c_{\mathrm{red}} = 0.489627\ldots$ vs.\ $\tfrac{4}{5}\eta^2$), and produce at complex germs a first $G = 2$ escape level with double-exponential backward growth displaced in limiting angle by $+\tfrac{2}{3}\arg q_0$ relative to the Laguerre pole ray.
+\end{enumerate}
+
+All proofs maintain a strict separation between analytic theorems, computer-assisted certificates (exact rational Schur-complement gap isolation to $10^{-35}$ across $54$ cases; Arb interval-enclosure proofs of the two complex lifts, horizontal rays, and the $M = 720{,}000$ redshift diagnostic), high-precision numerical checks (including sparse Lanczos spectra up to $1.56 \times 10^6$ states), and a self-contained zero-\texttt{sorry} Lean~4 library (\texttt{PrimeLeaf2Lean}, $254$ public theorems plus $9$ private helpers on Lean~4.36.0) verifying the core finite combinatorial, telescoping, orbit-averaging, and differential-ring identities.
+
+This manuscript is original, has not been published elsewhere, and is not currently under consideration by another journal. All data, verification scripts, and Lean~4 proof files are openly available at \url{https://github.com/gbarbalinardo/primeleaf-catalan-criticality}.
+
+Thank you for your time and consideration.
+
+\vspace{0.8em}
+\noindent Sincerely,\\[0.5em]
+\textbf{Giuseppe Barbalinardo}\\
+Da Vinci Labs, Berkeley, CA, USA
+
+\end{document}
