@@ -35,6 +35,7 @@ prime-paper2/
 ├── data/                                     # Curated numerical & certificate archive (see data/README.md)
 ├── scripts/
 │   ├── make_paper2_figures.py                # Reproduces all 4 vector PDF figures offline
+│   ├── make_blog_visuals.py                  # Reproduces all 7 custom 300-DPI blog explainer PNGs
 │   ├── verify_arb.py                         # Independent Arb proof check (1,769 boxes + 136 ray pieces)
 │   ├── verify_airy_arb.py                    # Independent 50-digit Arb M=720,000 redshift bracket replay
 │   ├── verify_schur.py                       # Independent exact rational Schur check (54 gaps + 63 witnesses)
@@ -42,8 +43,9 @@ prime-paper2/
 ├── tests/
 │   └── test_paper2.py                        # 29 offline pytest checks
 ├── blog/
-│   ├── catalan-criticality-blog.md           # Plain-English companion blog post
-│   └── social-launch.md                      # LinkedIn post + 5-post X/Twitter thread + figure guide
+│   ├── catalan-criticality-blog.md           # Plain-English visual companion blog post
+│   ├── social-launch.md                      # LinkedIn post + 6-post X/Twitter thread + visual guide
+│   └── images/                               # Editorial hero + 7 custom explainers + 4 paper PNGs
 ├── submission/
 │   ├── primeleaf-paper2-arxiv-v1.tar.gz      # Standalone arXiv source bundle
 │   ├── arxiv-metadata.md                     # arXiv categories, comments, and <1920-char abstract
