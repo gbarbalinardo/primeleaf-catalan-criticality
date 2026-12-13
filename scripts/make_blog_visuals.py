@@ -282,7 +282,7 @@ def make_02_root_cut_entanglement():
 
     ax.text(7.0, 7.22, "Same Woodwork, Different Writing: Why Counting States Misleads You",
             ha="center", va="center", fontsize=20, fontweight="bold", color=INK)
-    ax.text(7.0, 6.80, "Cutting a multiplication tree at the root measures quantum entanglement — and Catalan lopsidedness bottlenecks it hard.",
+    ax.text(7.0, 6.80, "Cutting a multiplication tree at the root measures quantum entanglement, and Catalan lopsidedness bottlenecks it hard.",
             ha="center", va="center", fontsize=12, color=MUTED)
 
     # LEFT COLUMN: 4-disk cut experiment (two stacked cards)
@@ -389,7 +389,7 @@ def make_03_hinges_mobile_string():
 
     ax.text(7.0, 7.22, "Brass Hinges, Bush Collapse & The 8-Inch vs. 9-Inch Thread",
             ha="center", va="center", fontsize=20, fontweight="bold", color=INK)
-    ax.text(7.0, 6.80, "Twisting hinges merges four lopsided shapes into one bush — and never changes a single inch of thread length.",
+    ax.text(7.0, 6.80, "Twisting hinges merges four lopsided shapes into one bush, and never changes a single inch of thread length.",
             ha="center", va="center", fontsize=12, color=MUTED)
 
     # LEFT PANEL: Bush collapse (4 lopsided connected by twists vs 1 balanced via bracket move)
@@ -399,7 +399,7 @@ def make_03_hinges_mobile_string():
 
     # Lopsided bush container
     add_card(ax, 0.70, 2.94, 5.90, 2.84, fc=TERRA_LT, ec=TERRA, lw=1.6, radius=0.14, shadow=False, zorder=2)
-    ax.text(0.92, 5.54, "Lopsided Bush  (4 cards — connected by hinge twists)",
+    ax.text(0.92, 5.54, "Lopsided Bush  (4 cards, connected by hinge twists)",
             ha="left", va="center", fontsize=9.8, fontweight="bold", color=TERRA, zorder=3)
 
     lops_x = [1.44, 2.89, 4.34, 5.79]
@@ -685,7 +685,7 @@ def make_05_airy_unification_53deg():
 
     fig = plt.figure(figsize=(14, 7.0), dpi=300)
     fig.patch.set_facecolor(BG)
-    fig.suptitle("Two Different Worlds, One Universal Airy Curve — Then a 53° Split",
+    fig.suptitle("Two Different Worlds, One Universal Airy Curve, Then a 53° Split",
                  fontsize=20, fontweight="bold", color=INK, y=0.965)
     fig.text(0.5, 0.91,
              "Feynman loops (poles) and string-redshift (smooth steep walls) match identically on ℝ, then diverge sharply in ℂ.",
@@ -817,7 +817,7 @@ def make_06_fair_bet_payoff():
 
     ax.text(7.0, 5.80, "Paying for String (z = 2) Turns the Crooked Bet Fair",
             ha="center", va="center", fontsize=21, fontweight="bold", color=INK)
-    ax.text(7.0, 5.38, "Each extra inch carrying a 2 multiplies a card's statistical weight by 2⁻² = 1/4 — balancing the entire deck.",
+    ax.text(7.0, 5.38, "Each extra inch carrying a 2 multiplies a card's statistical weight by 2⁻² = 1/4, balancing the entire deck.",
             ha="center", va="center", fontsize=12, color=MUTED)
 
     # LEFT BOX: Before (z = 0)
@@ -921,7 +921,7 @@ def make_07_why_it_matters_map():
          "• Identical primes obey an exact area law (≤ 3.36 nats).\n"
          "• Distinct primes hit exact square-root criticality √(πk)\n"
          "  even with 2ᵏ − 2 Schmidt channels!\n"
-         "• Same geometry — species alone flips the scaling law."),
+         "• Same geometry; species alone flips the scaling law."),
         (8.52, 4.18, 5.18, 2.58, BRASS, BRASS_LT, "2 · QUANTUM DYNAMICS",
          "Symmetry Collapse & Speed Limit",
          "• Fast hinge twists collapse 24.5B trees → 1.56M bushes\n"
@@ -938,7 +938,7 @@ def make_07_why_it_matters_map():
          "Airy Universality + 53° Complex Split",
          "• Feynman loops (poles) and depth-redshift strings\n"
          "  (smooth walls) share the exact Airy curve Ai'/Ai.\n"
-         "• Beyond leading order they separate cleanly — and in ℂ\n"
+         "• Beyond leading order they separate cleanly, and in ℂ\n"
          "  their escape rays diverge by 52.89° = (2/3) arg(q₀)."),
     ]
 
