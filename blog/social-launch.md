@@ -22,7 +22,7 @@ Because ordinary arithmetic throws away how a number was assembled—2 × 8 and 
 Every structural pillar is openly auditable: 254 machine-checked zero-sorry Lean 4 theorems, Arb interval verifiers, and 54 exact rational Schur gaps isolated to 10⁻³⁵.
 
 Read the visual plain-English story:
-[blog link]
+https://giuseppe.barbalinardo.com/09-blog-catalan-criticality.html
 
 Read the paper — *Catalan Criticality in the Prime-Leaf Tree Gas* (submitted to *Journal of Statistical Physics*):
 [arXiv link]
@@ -78,7 +78,7 @@ Then in the complex plane their escape directions diverge by 52.89°!
 
 And setting string price z = 2 turns our crooked 4-to-1 bet on 16 into a fair 4-to-4 bet.
 
-Visual story: [blog link]
+Visual story: https://giuseppe.barbalinardo.com/09-blog-catalan-criticality.html
 Paper: [arXiv link]
 Code & proofs: https://github.com/gbarbalinardo/primeleaf-catalan-criticality
 
