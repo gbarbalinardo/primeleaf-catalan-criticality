@@ -1,6 +1,7 @@
 # Catalan Criticality in the Prime-Leaf Tree Gas
 
 **Paper 2:** *Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality*  
+**Preprint:** [`arXiv:2612.21123`](https://arxiv.org/abs/2612.21123) (`cond-mat.stat-mech`, submitted to *Journal of Statistical Physics*)  
 **Author:** Giuseppe Barbalinardo (Da Vinci Labs, Berkeley, CA, USA · `giuseppe@dvnclabs.com` · ORCID [`0000-0002-7829-4403`](https://orcid.org/0000-0002-7829-4403))  
 **Companion Paper 1:** *Prime-Leaf Tree Theory* (`v0.4.0`, Zenodo DOI [`10.5281/zenodo.25151661`](https://doi.org/10.5281/zenodo.25151661); concept DOI [`10.5281/zenodo.21252898`](https://doi.org/10.5281/zenodo.21252898); earlier preprint [`arXiv:2612.10941v1`](https://arxiv.org/abs/2612.10941v1))
 

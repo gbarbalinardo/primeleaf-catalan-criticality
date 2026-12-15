@@ -3,7 +3,13 @@ message: "If you use this manuscript, archive, verification scripts, or Lean 4 l
 title: "Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality"
 type: software
 version: "1.0.0"
-date-released: "2026-12-13"
+date-released: "2026-12-15"
+url: "https://arxiv.org/abs/2612.21123"
+repository-code: "https://github.com/gbarbalinardo/primeleaf-catalan-criticality"
+identifiers:
+  - type: other
+    value: "arXiv:2612.21123"
+    description: "arXiv preprint (cond-mat.stat-mech)"
 authors:
   - family-names: "Barbalinardo"
     given-names: "Giuseppe"
