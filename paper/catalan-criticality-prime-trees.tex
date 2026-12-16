@@ -2848,31 +2848,6 @@ $n_0 = p_1\cdots p_k$ (and analogously for Connes--Kreimer prime-insertion/delet
 couplings whenever the perturbed ground state remains simple)?
 \end{question}
 
-\section*{Acknowledgments}
-
-During the preparation of this work the author used multiple AI systems for drafting,
-computation, formalization, and adversarial verification. The author reviewed, edited,
-and verified all mathematical arguments, code, and formal proofs, and takes full
-responsibility for the contents of the paper.
-
-\section*{Data and code availability}
-
-The portable offline verification archive accompanying this paper contains the curated
-datasets in \texttt{data/} (including the full leading-pole grid
-\texttt{laguerre\_first\_poles.csv} and mixed-species checks
-\texttt{mixed\_species\_diagnostics.csv}), the figure script
-\texttt{make\_paper2\_figures.py} in \texttt{scripts/}, the independent Arb and rational
-Schur verifiers (\texttt{verify\_arb.py} and \texttt{verify\_airy\_arb.py} with
-\texttt{python-flint 0.6.0}, and \texttt{verify\_schur.py} with \texttt{scipy 1.13.1}),
-the automated \texttt{pytest} suite (\texttt{tests/test\_paper2.py}, $29$ offline checks),
-and the self-contained zero-\texttt{sorry} Lean~4 library \texttt{PrimeLeaf2Lean} built on
-\texttt{leanprover/lean4:v4.36.0} (Appendix~\ref{app:lean}). Raw upstream production runs
-(such as the largest C/Lanczos diagonalizations at $k = 14$ and $k = 22$) are documented
-separately in Appendix~\ref{app:verification}.
-The companion paper~\cite{paper1} and its \texttt{primeleaf} package (\texttt{v0.4.0})
-are archived on Zenodo at \url{https://doi.org/10.5281/zenodo.25151661} (concept DOI
-\url{https://doi.org/10.5281/zenodo.21252898}).
-
 \appendix
 \section{Computational verification, Arb interval certificates, and rational Schur bounds}\label{app:verification}
 
@@ -3207,6 +3182,42 @@ $U_0(X) = -u(X/r)/r$, and $U = U_0 - \eta v(X/r)/r^2$ (evaluated on paper).
 \end{table}
 
 \clearpage
+\section*{Acknowledgments}
+
+During the preparation of this work the author used multiple AI systems for drafting,
+computation, formalization, and adversarial verification. The author reviewed, edited,
+and verified all mathematical arguments, code, and formal proofs, and takes full
+responsibility for the contents of the paper.
+
+\section*{Declarations}
+
+\paragraph{Funding.}
+No funds, grants, or other support were received for conducting this study or preparing
+this manuscript.
+
+\paragraph{Conflict of interest.}
+The author declares no competing financial or non-financial interests and has no conflicts
+of interest to disclose.
+
+\paragraph{Data and code availability.}
+All datasets, scripts, computer-assisted proof verifiers, and Lean~4 formalization files
+supporting the findings of this study are openly available in the companion repository at
+\url{https://github.com/gbarbalinardo/primeleaf-catalan-criticality}. Specifically, the
+portable offline verification archive contains the curated datasets in \texttt{data/}
+(including the full leading-pole grid \texttt{laguerre\_first\_poles.csv} and
+mixed-species checks \texttt{mixed\_species\_diagnostics.csv}), the figure script
+\texttt{make\_paper2\_figures.py} in \texttt{scripts/}, the independent Arb and rational
+Schur verifiers (\texttt{verify\_arb.py} and \texttt{verify\_airy\_arb.py} with
+\texttt{python-flint 0.6.0}, and \texttt{verify\_schur.py} with \texttt{scipy 1.13.1}),
+the automated \texttt{pytest} suite (\texttt{tests/test\_paper2.py}, $29$ offline checks),
+and the self-contained zero-\texttt{sorry} Lean~4 library \texttt{PrimeLeaf2Lean} built on
+\texttt{leanprover/lean4:v4.36.0} (Appendix~\ref{app:lean}). Raw upstream production runs
+(such as the largest C/Lanczos diagonalizations at $k = 14$ and $k = 22$) are documented
+separately in Appendix~\ref{app:verification}.
+The companion paper~\cite{paper1} and its \texttt{primeleaf} package (\texttt{v0.4.0})
+are archived on Zenodo at \url{https://doi.org/10.5281/zenodo.25151661} (concept DOI
+\url{https://doi.org/10.5281/zenodo.21252898}).
+
 %======================================================================
 \begin{thebibliography}{99}
 

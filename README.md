@@ -9,7 +9,7 @@
 
 ## Overview
 
-This repository contains the complete LaTeX manuscript (54 pages, 4 vector PDF figures, 8 tables), curated high-precision datasets, independent computer-assisted proof verifiers (Arb ball arithmetic & exact rational Schur congruence), offline `pytest` suite, and self-contained zero-`sorry` Lean 4 formalization (`PrimeLeaf2Lean`, Lean `v4.36.0`) for **Paper 2**.
+This repository contains the complete LaTeX manuscript (55 pages, 4 vector PDF figures, 8 tables), curated high-precision datasets, independent computer-assisted proof verifiers (Arb ball arithmetic & exact rational Schur congruence), offline `pytest` suite, and self-contained zero-`sorry` Lean 4 formalization (`PrimeLeaf2Lean`, Lean `v4.36.0`) for **Paper 2**.
 
 Four asymptotic regimes of the prime-leaf tree gas $Z_{\mathcal{T}}(s) = P(s) + Z_{\mathcal{T}}(s)^2$ are analyzed around its Catalan square-root fold $P(\sigma^*) = \frac{1}{4}$:
 
@@ -25,8 +25,8 @@ Four asymptotic regimes of the prime-leaf tree gas $Z_{\mathcal{T}}(s) = P(s) + 
 ```text
 prime-paper2/
 ├── paper/
-│   ├── catalan-criticality-prime-trees.tex   # Master LaTeX manuscript (3,382 lines)
-│   ├── catalan-criticality-prime-trees.pdf   # Compiled 54-page PDF (0 warnings, 0 float drift)
+│   ├── catalan-criticality-prime-trees.tex   # Master LaTeX manuscript (3,393 lines)
+│   ├── catalan-criticality-prime-trees.pdf   # Compiled 55-page PDF (0 warnings, 0 float drift)
 │   └── figures/                              # 4 publication-grade vector PDF figures
 ├── lean/
 │   ├── lean-toolchain                        # leanprover/lean4:v4.36.0
