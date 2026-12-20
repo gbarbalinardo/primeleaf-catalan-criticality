@@ -191,9 +191,9 @@ def make_01_five_card_bet():
     ax.axis("off")
 
     # Header
-    ax.text(7.0, 7.18, "The Crooked Five-Card Bet on 16",
+    ax.text(7.0, 7.18, "The Five Possible Groupings of Four 2s",
             ha="center", va="center", fontsize=22, fontweight="bold", color=INK)
-    ax.text(7.0, 6.76, "Every way to parenthesize four 2s goes on one card. Shuffle and draw. What was the last multiplication?",
+    ax.text(7.0, 6.76, "Write each grouping on a card, shuffle, and draw one. What was the last multiplication?",
             ha="center", va="center", fontsize=12.5, color=MUTED)
 
     # 5 cards layout
@@ -258,13 +258,13 @@ def make_01_five_card_bet():
     ax.text(6.075, by + 0.26, "Only one way to make each 4", ha="center", va="center",
             fontsize=9.4, color=MUTED)
 
-    # Panel 3: 100-disk shocker
+    # Panel 3: 100-disk comparison
     add_card(ax, 8.05, by, 5.50, bh, fc=BRASS_LT, ec=BRASS, lw=1.8, radius=0.14)
-    ax.text(10.80, by + 1.22, "AND WITH 100 WOODEN 2s?", ha="center", va="center",
+    ax.text(10.80, by + 1.22, "WITH 100 WOODEN 2s", ha="center", va="center",
             fontsize=11.0, fontweight="bold", color=BRASS)
-    ax.text(10.80, by + 0.74, "A lone 2 STILL wins:  100 / 197 = 50.76%",
+    ax.text(10.80, by + 0.74, "One leaf on either side:  100 / 197 ≈ 50.76%",
             ha="center", va="center", fontsize=11.0, fontweight="bold", color=INK)
-    ax.text(10.80, by + 0.28, "Beating all 98 other splits combined (97 / 197 = 49.24%)!",
+    ax.text(10.80, by + 0.28, "All 97 other sizes combined:  97 / 197 ≈ 49.24%",
             ha="center", va="center", fontsize=9.6, color=MUTED)
 
     fig.savefig(OUT / "01_five_card_bet.png", dpi=300, bbox_inches="tight", pad_inches=0.18)
@@ -280,9 +280,9 @@ def make_02_root_cut_entanglement():
     ax.set_ylim(0, 7.6)
     ax.axis("off")
 
-    ax.text(7.0, 7.22, "Same Woodwork, Different Writing: Why Counting States Misleads You",
+    ax.text(7.0, 7.22, "Root Entropy for Different Prime Labels",
             ha="center", va="center", fontsize=20, fontweight="bold", color=INK)
-    ax.text(7.0, 6.80, "Cutting a multiplication tree at the root measures quantum entanglement, and Catalan lopsidedness bottlenecks it hard.",
+    ax.text(7.0, 6.80, "Cutting a multiplication tree at the root measures the quantum entanglement across the split.",
             ha="center", va="center", fontsize=12, color=MUTED)
 
     # LEFT COLUMN: 4-disk cut experiment (two stacked cards)
@@ -299,7 +299,7 @@ def make_02_root_cut_entanglement():
 
     ax.text(lx + 2.95, 5.56, "Possible left products:", ha="left", va="center",
             fontsize=10.5, fontweight="bold", color=INK)
-    ax.text(lx + 2.95, 5.05, "• 2  (prob 2/5)\n• 4  (prob 1/5)  ← only 1 option!\n• 8  (prob 2/5)",
+    ax.text(lx + 2.95, 5.05, "• 2  (prob 2/5)\n• 4  (prob 1/5)  ← only 1 option\n• 8  (prob 2/5)",
             ha="left", va="center", fontsize=9.8, color=MUTED, linespacing=1.45)
     add_card(ax, lx + 2.92, 3.84, 3.04, 0.56, fc=TEAL_LT, ec=TEAL, lw=1.2, radius=0.10, shadow=False, zorder=3)
     ax.text(lx + 4.44, 4.12, "Entanglement = 1.055 nats", ha="center", va="center",
@@ -319,7 +319,7 @@ def make_02_root_cut_entanglement():
 
     ax.text(lx + 2.95, 2.46, "Same 5 shapes & split odds:", ha="left", va="center",
             fontsize=9.8, fontweight="bold", color=INK)
-    ax.text(lx + 2.95, 1.90, "A 2-disk left branch now unlocks\n6, 10, 14, 15, 21, or 35\n(6 choices instead of just 4)!",
+    ax.text(lx + 2.95, 1.90, "A 2-disk left branch now allows\n6, 10, 14, 15, 21, or 35\n(6 products, previously only 4)",
             ha="left", va="center", fontsize=9.6, color=MUTED, linespacing=1.42)
     add_card(ax, lx + 2.92, 0.72, 3.04, 0.56, fc=TERRA_LT, ec=TERRA, lw=1.2, radius=0.10, shadow=False, zorder=3)
     ax.text(lx + 4.44, 1.00, "Entanglement = 2.522 nats", ha="center", va="center",
@@ -337,11 +337,11 @@ def make_02_root_cut_entanglement():
         ("Naive state-count guess  (2¹⁰⁰ − 2 ≈ 10³⁰ equal-odds channels)", 69.31, "#C5CCD6", INK,
          "69.31 nats  (volume law)"),
         ("100 distinct primes  ·  squarefree √(πk) law", 17.75, TERRA, TERRA,
-         "17.75 nats  (74% lower! Grows as √πk)"),
+         "17.75 nats  (74% lower; grows as √πk)"),
         ("50 twos & 50 threes  ·  fixed prime species", 3.97, BRASS, BRASS,
-         "3.97 nats  (caps at 4.64 forever)"),
+         "3.97 nats  (limit ≈ 4.64)"),
         ("100 identical 2s  ·  bosonic area law", 2.85, TEAL, TEAL,
-         "2.85 nats  (caps at 3.36 forever)"),
+         "2.85 nats  (limit ≈ 3.36)"),
     ]
 
     bar_x0 = rx + 0.34
@@ -371,7 +371,7 @@ def make_02_root_cut_entanglement():
     add_card(ax, rx + 0.34, 0.58, rw - 0.68, 0.68, fc=BRASS_LT, ec=BRASS, lw=1.2,
              radius=0.10, shadow=False, zorder=4)
     ax.text(rx + rw / 2.0, 0.92,
-            "Why so low? Even splits (50 vs. 50) carry huge information,\nbut Catalan odds make them rare!",
+            "Why so low? Even splits (50 vs. 50) carry large information,\nbut Catalan odds make them rare.",
             ha="center", va="center", fontsize=9.2, fontweight="bold", color=INK, linespacing=1.32, zorder=5)
 
     fig.savefig(OUT / "02_root_cut_entanglement.png", dpi=300, bbox_inches="tight", pad_inches=0.18)
@@ -422,7 +422,7 @@ def make_03_hinges_mobile_string():
                             arrowstyle="<->,head_width=6,head_length=7",
                             color=TEAL, lw=2.5, zorder=7)
     ax.add_patch(arr_b)
-    ax.text(3.84, 2.55, "MUST move a bracket!\n((A×B)×C) ↔ (A×(B×C))",
+    ax.text(3.84, 2.55, "Requires moving a bracket\n((A×B)×C) ↔ (A×(B×C))",
             ha="left", va="center", fontsize=9.4, fontweight="bold", color=TEAL, zorder=8)
 
     # Balanced bush container (full width!)
@@ -431,7 +431,7 @@ def make_03_hinges_mobile_string():
               leaf_r=0.125, fontsize=8, show_hinges=True)
     ax.text(2.86, 1.72, "Balanced Bush  (1 card)", ha="left", va="center",
             fontsize=10.8, fontweight="bold", color=TEAL, zorder=4)
-    ax.text(2.86, 1.18, "At 22 leaves: 24.5 billion ordered trees\ncollapse to 1.56 million bushes!",
+    ax.text(2.86, 1.18, "At 22 leaves: 24.5 billion ordered trees\ncollapse to 1.56 million bushes",
             ha="left", va="center", fontsize=9.4, color=MUTED, linespacing=1.38, zorder=4)
 
     # RIGHT PANEL: Measuring the thread (8 inches vs 9 inches)
@@ -488,7 +488,7 @@ def make_03_hinges_mobile_string():
     # Bottom theorem strip in right panel (2 clean lines!)
     add_card(ax, 7.45, 0.72, 5.85, 0.82, fc=BRASS_LT, ec=BRASS, lw=1.4, radius=0.12, shadow=False, zorder=3)
     ax.text(10.375, 1.13,
-            "Hinge twists never change a single inch of thread\n→ proves a universal 1/√k speed limit on relaxation!",
+            "Hinge twists preserve every inch of thread\n→ yields a 1/√k upper bound on the spectral gap.",
             ha="center", va="center", fontsize=9.8, fontweight="bold", color=INK, linespacing=1.35, zorder=4)
 
     fig.savefig(OUT / "03_hinges_mobile_string.png", dpi=300, bbox_inches="tight", pad_inches=0.18)
@@ -515,7 +515,7 @@ def make_04_prime_clocks_riemann():
     fig.suptitle("Prime Clocks & Certified Trails Across Riemann's Critical Line",
                  fontsize=20, fontweight="bold", color=INK, y=0.965)
     fig.text(0.5, 0.91,
-             "Each prime contributes a spinning arrow p⁻ˢ. Follow where the chain hits the Catalan fold P(s) = 1/4 → ∞.",
+             "Each prime contributes a rotating arrow p⁻ˢ. The target increases from 1/4 along each path.",
              ha="center", va="center", fontsize=12, color=MUTED)
 
     # Left axes: Prime clock chain illustration
@@ -525,9 +525,9 @@ def make_04_prime_clocks_riemann():
         sp.set_color(BORDER)
         sp.set_linewidth(1.4)
 
-    # Compute real head-to-tail partial sums of prime arrows at s = 1.5443 + 10.0154i
+    # Compute real head-to-tail partial sums of prime arrows at s = 1.5443 + 10.0122i
     primes = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
-    s_ex = complex(1.5443, 10.0154)
+    s_ex = complex(1.5443, 10.0122)
     pts = [0j]
     for p in primes:
         pts.append(pts[-1] + p ** (-s_ex))
@@ -562,14 +562,14 @@ def make_04_prime_clocks_riemann():
     # Target bullseye at P(s) = 1/4
     ax1.scatter([0.25], [0.0], s=180, fc=BRASS_LT, ec=BRASS, lw=2.4, zorder=8)
     ax1.scatter([0.25], [0.0], s=40, fc=BRASS, ec="none", zorder=9)
-    ax1.annotate("Catalan fold target\nP(s) = 1/4  (then → +∞)",
+    ax1.annotate("Catalan fold target\nP(s) = 1/4 (full sum)",
                  xy=(0.25, 0.0), xytext=(0.14, 0.145),
                  fontsize=10.2, fontweight="bold", color=INK,
                  bbox=dict(boxstyle="round,pad=0.32", fc=BRASS_LT, ec=BRASS, lw=1.3),
                  arrowprops=dict(arrowstyle="->", color=BRASS, lw=1.6),
                  zorder=9)
 
-    ax1.set_title("A. Spinning Prime Arrows at s = 1.544 + 10.015 i",
+    ax1.set_title("A. First 15 Prime Arrows at s = 1.544 + 10.012 i",
                   fontsize=12.5, fontweight="bold", color=INK, pad=10)
     ax1.set_xlabel("Real part of prime sum  Re P(s)", fontsize=10.5)
     ax1.set_ylabel("Imaginary part  Im P(s)", fontsize=10.5)
@@ -591,7 +591,7 @@ def make_04_prime_clocks_riemann():
 
     # Critical line Re s = 1/2
     ax2.axvline(0.5, color=BERRY, ls="--", lw=2.2, zorder=2)
-    ax2.text(0.525, 11.42, "Riemann Critical Line\nRe s = 1/2  (no finite endpoints!)",
+    ax2.text(0.525, 11.42, "Riemann Critical Line\nRe s = 1/2  (no finite endpoints)",
              ha="left", va="top", fontsize=9.5, fontweight="bold", color=BERRY)
 
     # Half-zero line Re s = 1/4
@@ -625,14 +625,14 @@ def make_04_prime_clocks_riemann():
                      arrowprops=dict(arrowstyle="->", color=BERRY, lw=1.4), zorder=9)
 
     # Label box counts neatly along trails
-    ax2.text(0.84, 9.88, "381 Arb boxes\n(certified!)", fontsize=9.0, fontweight="bold",
+    ax2.text(0.84, 9.88, "381 Arb boxes\n(certified)", fontsize=9.0, fontweight="bold",
              color=TEAL, ha="center", bbox=dict(boxstyle="round,pad=0.22", fc=TEAL_LT, ec=TEAL, lw=1.0))
-    ax2.text(0.96, 7.05, "1,388 Arb boxes\n(certified!)", fontsize=9.0, fontweight="bold",
+    ax2.text(0.96, 7.05, "1,388 Arb boxes\n(certified)", fontsize=9.0, fontweight="bold",
              color=TEAL, ha="center", bbox=dict(boxstyle="round,pad=0.22", fc=TEAL_LT, ec=TEAL, lw=1.0))
 
     # Formula callout explaining the minus sign (placed cleanly in open space!)
     ax2.text(1.14, 8.78,
-             "Why HALF a zeta zero?\nP(s) = log ζ(s) − ½ log ζ(2s) + …\nThe minus sign flips the plunge\nat ζ(2s) = 0 into +∞!",
+             "Why half a zeta zero?\nP(s) = log ζ(s) − ½ log ζ(2s) + …\nThe minus sign flips the plunge\nat ζ(2s) = 0 into +∞.",
              ha="center", va="center", fontsize=8.8, color=INK,
              bbox=dict(boxstyle="round,pad=0.34", fc=CARD, ec=INK, lw=1.1), zorder=9)
 
@@ -685,10 +685,10 @@ def make_05_airy_unification_53deg():
 
     fig = plt.figure(figsize=(14, 7.0), dpi=300)
     fig.patch.set_facecolor(BG)
-    fig.suptitle("Two Different Worlds, One Universal Airy Curve, Then a 53° Split",
+    fig.suptitle("The Airy Limit Near the Fold and the 53° Complex Split",
                  fontsize=20, fontweight="bold", color=INK, y=0.965)
     fig.text(0.5, 0.91,
-             "Feynman loops (poles) and string-redshift (smooth steep walls) match identically on ℝ, then diverge sharply in ℂ.",
+             "The leading profiles agree after rescaling on ℝ, then separate in direction around a complex fold.",
              ha="center", va="center", fontsize=12, color=MUTED)
 
     # Left panel: Real-axis Airy collapse
@@ -713,7 +713,7 @@ def make_05_airy_unification_53deg():
                 label="String-price model  G(s, z)  (z = 10⁻⁴)", zorder=7)
 
     ax1.axvline(0.0, color=BRASS, ls=":", lw=1.3, zorder=1)
-    ax1.annotate("Catalan fold X = 0\nBoth hit −Ai'(0)/Ai(0) ≈ +0.729",
+    ax1.annotate("Catalan fold X = 0\nLimiting value at X = 0 ≈ 0.729",
                  xy=(0.0, 0.729), xytext=(0.30, -1.05),
                  fontsize=9.5, fontweight="bold", color=INK,
                  bbox=dict(boxstyle="round,pad=0.30", fc=BRASS_LT, ec=BRASS, lw=1.2),
@@ -791,7 +791,7 @@ def make_05_airy_unification_53deg():
 
     # Explanation pill at top
     ax2.text(0.0, 1.05,
-             "Why the 53° split?  Cube-root scaling (q₀ z)¹/³\ndivides the complex phase φ by 3!",
+             "Why the 53° split?  Cube-root scaling (q₀ z)¹/³\ndivides the complex phase φ by 3.",
              ha="center", va="center", fontsize=9.8, fontweight="bold", color=INK,
              bbox=dict(boxstyle="round,pad=0.32", fc=TEAL_LT, ec=TEAL, lw=1.2), zorder=9)
 
@@ -815,7 +815,7 @@ def make_06_fair_bet_payoff():
     ax.set_ylim(0, 6.2)
     ax.axis("off")
 
-    ax.text(7.0, 5.80, "Paying for String (z = 2) Turns the Crooked Bet Fair",
+    ax.text(7.0, 5.80, "Setting String Price z = 2 Balances the Five-Card Bet",
             ha="center", va="center", fontsize=21, fontweight="bold", color=INK)
     ax.text(7.0, 5.38, "Each extra inch carrying a 2 multiplies a card's statistical weight by 2⁻² = 1/4, balancing the entire deck.",
             ha="center", va="center", fontsize=12, color=MUTED)
@@ -848,7 +848,7 @@ def make_06_fair_bet_payoff():
     add_card(ax, 4.42, 1.15, 0.88, 0.62, fc=TEAL, ec="none", lw=0, radius=0.10, shadow=False, zorder=3)
     ax.text(4.86, 1.46, "20%", ha="center", va="center",
             fontsize=10.5, fontweight="bold", color=CARD, zorder=4)
-    ax.text(3.00, 0.82, "Crooked 4-to-1 odds", ha="center", va="center",
+    ax.text(3.00, 0.82, "4-to-1 odds", ha="center", va="center",
             fontsize=10.5, fontweight="bold", color=TERRA)
 
     # CENTER TRANSFORMATION ARROW
@@ -857,7 +857,7 @@ def make_06_fair_bet_payoff():
             fontsize=10.5, fontweight="bold", color=BRASS)
     ax.text(7.00, 3.00, "z = 2", ha="center", va="center",
             fontsize=20, fontweight="bold", color=INK)
-    ax.text(7.00, 2.42, "1 inch shorter\n= 2² = 4× weight!", ha="center", va="center",
+    ax.text(7.00, 2.42, "1 inch shorter\n= 2² = 4× weight", ha="center", va="center",
             fontsize=10.0, fontweight="bold", color=INK, linespacing=1.3)
     ax.annotate("", xy=(8.42, 2.91), xytext=(8.18, 2.91),
                 arrowprops=dict(arrowstyle="-|>,head_width=0.45,head_length=0.55", color=BRASS, lw=3.0))
@@ -868,7 +868,7 @@ def make_06_fair_bet_payoff():
     add_card(ax, 8.45, 0.55, 5.10, 4.45, fc=CARD, ec=TEAL, lw=2.0, radius=0.15)
     ax.text(11.00, 4.65, "AFTER: String Priced at z = 2", ha="center", va="center",
             fontsize=13.5, fontweight="bold", color=TEAL)
-    ax.text(11.00, 4.26, "4 lopsided cards  vs.  4 copies of the 4×4 card!",
+    ax.text(11.00, 4.26, "4 lopsided cards  vs.  4 copies of the 4×4 card",
             ha="center", va="center", fontsize=10.3, color=MUTED)
 
     # 4 mini terracotta + 4 mini teal cards
@@ -893,7 +893,7 @@ def make_06_fair_bet_payoff():
     add_card(ax, 11.06, 1.15, 2.18, 0.62, fc=TEAL, ec="none", lw=0, radius=0.10, shadow=False, zorder=3)
     ax.text(12.15, 1.46, "You: 50%  (4)", ha="center", va="center",
             fontsize=11, fontweight="bold", color=CARD, zorder=4)
-    ax.text(11.00, 0.82, "Exact 4-to-4 FAIR BET!", ha="center", va="center",
+    ax.text(11.00, 0.82, "Exact 4-to-4 fair bet", ha="center", va="center",
             fontsize=11, fontweight="bold", color=TEAL)
 
     fig.savefig(OUT / "06_fair_bet_payoff.png", dpi=300, bbox_inches="tight", pad_inches=0.18)
@@ -909,37 +909,37 @@ def make_07_why_it_matters_map():
     ax.set_ylim(0, 8.0)
     ax.axis("off")
 
-    ax.text(7.0, 7.60, "Why This Discovery Matters: One Catalan Fold Unifies Four Worlds",
+    ax.text(7.0, 7.60, "Four Regimes Around the Same Catalan Fold",
             ha="center", va="center", fontsize=20, fontweight="bold", color=INK)
-    ax.text(7.0, 7.18, "Keeping the assembly history that ordinary arithmetic erases turns the integers into a live physics laboratory.",
+    ax.text(7.0, 7.18, "One quadratic equation Z = P + Z² organizes four problems across statistical physics and number theory.",
             ha="center", va="center", fontsize=12, color=MUTED)
 
     # Four corner cards
     cards = [
         (0.30, 4.18, 5.18, 2.58, TEAL, TEAL_LT, "1 · QUANTUM INFORMATION",
-         "State-Counting Lies About Entanglement",
-         "• Identical primes obey an exact area law (≤ 3.36 nats).\n"
-         "• Distinct primes hit exact square-root criticality √(πk)\n"
-         "  even with 2ᵏ − 2 Schmidt channels!\n"
-         "• Same geometry; species alone flips the scaling law."),
+         "Entanglement Scaling Across the Root Cut",
+         "• The entropy tends to B ≈ 3.36 nats for identical primes.\n"
+         "• Distinct primes grow as √(πk) rather than linearly,\n"
+         "  even with 2ᵏ − 2 Schmidt channels.\n"
+         "• Same tree geometry; prime species set the scaling."),
         (8.52, 4.18, 5.18, 2.58, BRASS, BRASS_LT, "2 · QUANTUM DYNAMICS",
-         "Symmetry Collapse & Speed Limit",
-         "• Fast hinge twists collapse 24.5B trees → 1.56M bushes\n"
+         "Bush Collapse and Relaxation Bound",
+         "• Fast hinge twists reduce 24.5B trees to 1.56M bushes\n"
          "  while preserving the spectral gap up to constants.\n"
-         "• Thread length proves an exact 1/√k gap ceiling\n"
-         "  for every positive twist rate (z_dyn ∈ [1/2, 1])."),
+         "• Thread length gives a 1/√k upper bound on the gap\n"
+         "  (if the exponent exists, it lies in [1/2, 1])."),
         (0.30, 1.18, 5.18, 2.58, BERRY, BERRY_LT, "3 · NUMBER THEORY",
-         "Bridge Across Riemann's Critical Line",
+         "Certified Paths Across Riemann's Line",
          "• Analytic continuation of the prime-tree branch cut\n"
-         "  sweeps directly across Re s = 1/2.\n"
-         "• 1,769 Arb interval boxes rigorously certify trails\n"
-         "  ending at half the first two zeta zeros: ρ₁/2 and ρ₂/2."),
+         "  crosses Re s = 1/2 transversely.\n"
+         "• 1,769 Arb interval boxes certify two paths\n"
+         "  with endpoints ρ₁/2 and ρ₂/2."),
         (8.52, 1.18, 5.18, 2.58, TERRA, TERRA_LT, "4 · UNIVERSAL CRITICALITY",
-         "Airy Universality + 53° Complex Split",
-         "• Feynman loops (poles) and depth-redshift strings\n"
-         "  (smooth walls) share the exact Airy curve Ai'/Ai.\n"
-         "• Beyond leading order they separate cleanly, and in ℂ\n"
-         "  their escape rays diverge by 52.89° = (2/3) arg(q₀)."),
+         "Airy Scaling and 53° Complex Split",
+         "• Loop corrections (poles) and string pricing (smooth walls)\n"
+         "  share the same leading Airy profile Ai'/Ai on ℝ.\n"
+         "• Beyond leading order they separate, and in ℂ\n"
+         "  angle between rays = 2|φ|/3 ≈ 52.89°."),
     ]
 
     # Spokes from center (7.0, 3.98) to each card inner corner
@@ -977,7 +977,7 @@ def make_07_why_it_matters_map():
     # Bottom verification ribbon
     add_card(ax, 0.30, 0.25, 13.40, 0.62, fc=INK, ec=BRASS, lw=1.6, radius=0.14, shadow=False, zorder=4)
     ax.text(7.0, 0.56,
-            "VERIFIED SCIENCE:  254 Zero-Sorry Lean 4 Theorems  ·  1,769 Arb Interval Boxes  ·  54 Exact Rational Schur Gaps (10⁻³⁵)  ·  Open Source",
+            "OPEN VERIFICATION:  254 Public Lean 4 Theorems  ·  1,769 Arb Interval Boxes  ·  54 Certified Gap Intervals  ·  Public Code",
             ha="center", va="center", fontsize=9.2, fontweight="bold", color=BRASS_LT, zorder=5)
 
     fig.savefig(OUT / "07_why_it_matters_map.png", dpi=300, bbox_inches="tight", pad_inches=0.18)
